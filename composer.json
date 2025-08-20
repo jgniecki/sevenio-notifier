@@ -1,7 +1,7 @@
 {
-    "name": "symfony/sevenio-notifier",
+    "name": "jgniecki/sevenio-notifier",
     "type": "symfony-notifier-bridge",
-    "description": "Symfony Seven.io Notifier Bridge",
+    "description": "Symfony 6.4 Seven.io Notifier Bridge",
     "keywords": ["sms", "sevenio", "notifier"],
     "homepage": "https://symfony.com",
     "license": "MIT",
